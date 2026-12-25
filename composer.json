@@ -17,7 +17,7 @@
     "require": {
         "php": "^8.0",
         "codeception/lib-innerbrowser": "^3.0 | ^4.0",
-        "codeception/codeception": "^5.0.8",
+        "codeception/codeception": "^5.0.8 | ^6.0",
         "laminas/laminas-db": "^2.11.3",
         "laminas/laminas-mvc": "^3.1.1"
     },
